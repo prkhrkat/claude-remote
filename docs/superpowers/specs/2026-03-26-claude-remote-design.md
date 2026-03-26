@@ -82,10 +82,11 @@ JSON messages over WebSocket on port 8765. All client messages include a `reques
 |---------|--------|-------------|
 | `session.list.response` | `requestId`, `sessions[]` | List of sessions with id, status, cwd, preview |
 | `session.output` | `sessionId`, `data` (base64) | Streamed terminal output |
-| `session.status` | `sessionId`, `status` | Session lifecycle events (started, ended) |
+| `session.status` | `sessionId`, `status` | Session lifecycle events. Status values: `"running"` (new session created or in progress), `"ended"` (process exited) |
 | `session.attached` | `requestId`, `sessionId` | Confirm attach succeeded |
 | `session.detached` | `requestId`, `sessionId` | Confirm detach succeeded |
 | `error` | `requestId`, `sessionId` (optional), `originType`, `message` | Error with context about what caused it |
+| `server.shutdown` | `message` | Server is shutting down — stop reconnect attempts |
 
 #### Session List Push
 
@@ -123,7 +124,7 @@ When `claude-bridge` receives SIGTERM or SIGINT, it sends a `server.shutdown` me
 #### 2. Sessions List
 - All Claude Code sessions listed with:
   - Working directory (e.g., `~/work/my-project`)
-  - Status badge (active / ended)
+  - Status badge (running / ended)
   - Last line of output as preview
 - Active sessions sorted to top
 - Automatically updated via `session.status` push events
