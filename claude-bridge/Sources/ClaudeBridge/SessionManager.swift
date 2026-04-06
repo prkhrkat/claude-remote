@@ -16,7 +16,11 @@ public final class SessionManager: @unchecked Sendable {
         let session = try PTYSession(id: id, command: command, arguments: arguments, workingDirectory: workingDirectory)
 
         session.onExit = { [weak self] in
-            self?.onSessionStatusChange?(id, "ended")
+            guard let self else { return }
+            self.onSessionStatusChange?(id, "ended")
+            self.lock.lock()
+            self.sessions.removeValue(forKey: id)
+            self.lock.unlock()
         }
 
         lock.lock()

@@ -14,7 +14,9 @@ enum ANSIParser {
                     let paramStart = input.index(after: next)
                     var paramEnd = paramStart
                     while paramEnd < input.endIndex &&
-                          (input[paramEnd].isNumber || input[paramEnd] == ";") {
+                          (input[paramEnd].isNumber || input[paramEnd] == ";" ||
+                           input[paramEnd] == "?" || input[paramEnd] == "<" ||
+                           input[paramEnd] == "=" || input[paramEnd] == ">") {
                         paramEnd = input.index(after: paramEnd)
                     }
                     if paramEnd < input.endIndex {

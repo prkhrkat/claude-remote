@@ -81,12 +81,9 @@ public final class PTYSession: @unchecked Sendable {
         posix_spawnattr_init(&spawnAttrs)
 
         let argv = ([command] + arguments).map { strdup($0) } + [nil]
-        let env = [
-            strdup("TERM=xterm-256color"),
-            strdup("HOME=\(NSHomeDirectory())"),
-            strdup("PATH=\(ProcessInfo.processInfo.environment["PATH"] ?? "/usr/bin:/bin")"),
-            nil
-        ]
+        var envDict = ProcessInfo.processInfo.environment
+        envDict["TERM"] = "xterm-256color"
+        let env = envDict.map { strdup("\($0.key)=\($0.value)") } + [nil]
 
         // Change to working directory before spawn
         let originalDir = FileManager.default.currentDirectoryPath
@@ -130,7 +127,7 @@ public final class PTYSession: @unchecked Sendable {
 
     public func resize(cols: UInt16, rows: UInt16) {
         var size = winsize(ws_row: rows, ws_col: cols, ws_xpixel: 0, ws_ypixel: 0)
-        ioctl(masterFD, TIOCSWINSZ, &size)
+        _ = ioctl(masterFD, TIOCSWINSZ, &size)
     }
 
     private func startReading() {
