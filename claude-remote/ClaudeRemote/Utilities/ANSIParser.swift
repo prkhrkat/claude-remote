@@ -11,7 +11,7 @@ enum ANSIParser {
             if input[i] == "\u{1b}" {
                 let next = input.index(after: i)
                 if next < input.endIndex && input[next] == "[" {
-                    var paramStart = input.index(after: next)
+                    let paramStart = input.index(after: next)
                     var paramEnd = paramStart
                     while paramEnd < input.endIndex &&
                           (input[paramEnd].isNumber || input[paramEnd] == ";") {

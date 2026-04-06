@@ -245,6 +245,13 @@ case "serve":
 
         // Keep the server running
         try serverChannel.closeFuture.wait()
+    } catch let error as IOError where error.errnoCode == EADDRINUSE {
+        print("Error: Port \(config.port) is already in use.")
+        print("A claude-bridge server may already be running.")
+        print("To find and stop it, run:")
+        print("  lsof -ti :\(config.port) | xargs kill")
+        try? eventLoopGroup.syncShutdownGracefully()
+        exit(1)
     } catch {
         print("Error starting WebSocket server: \(error)")
         try? eventLoopGroup.syncShutdownGracefully()

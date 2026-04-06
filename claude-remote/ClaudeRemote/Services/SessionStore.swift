@@ -14,6 +14,7 @@ class SessionStore: ObservableObject {
                 self?.handleMessage(message)
             }
         }
+        refreshSessions()
     }
 
     func disconnect() {
