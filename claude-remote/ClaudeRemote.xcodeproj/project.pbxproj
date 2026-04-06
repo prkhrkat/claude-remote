@@ -15,6 +15,7 @@
 		885F5503AF021AC7DB416EAB /* Session.swift in Sources */ = {isa = PBXBuildFile; fileRef = 15E00DEF99F4FC7BA6CDA56F /* Session.swift */; };
 		9530CF17E97F01BD340F4D00 /* WebSocketClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2C6F65504B97658B784D052A /* WebSocketClient.swift */; };
 		BA1DAAE50DEFD5814957CFC6 /* ANSIParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A2A42EE358FC00A99E7E36F /* ANSIParser.swift */; };
+		E1A4B2C3D4E5F6A7B8C9D0E1 /* TerminalState.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1A4B2C3D4E5F6A7B8C9D0F1 /* TerminalState.swift */; };
 		C0B19A7203BCFF01CCD59A5A /* Message.swift in Sources */ = {isa = PBXBuildFile; fileRef = 31142236A2D6F0C4C637A287 /* Message.swift */; };
 		CCE94392A58EEC5C87C49283 /* SessionsListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D254B568FABA9807FDC8F9EF /* SessionsListView.swift */; };
 		F5B54118F7DBA2F8CD0A39CF /* KeychainService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1D318436DD234E3A18F0B09E /* KeychainService.swift */; };
@@ -34,6 +35,7 @@
 		07B98D834EAF4BFD6EB3CAD3 /* ANSIParserTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ANSIParserTests.swift; sourceTree = "<group>"; };
 		15E00DEF99F4FC7BA6CDA56F /* Session.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Session.swift; sourceTree = "<group>"; };
 		1A2A42EE358FC00A99E7E36F /* ANSIParser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ANSIParser.swift; sourceTree = "<group>"; };
+		F1A4B2C3D4E5F6A7B8C9D0F1 /* TerminalState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TerminalState.swift; sourceTree = "<group>"; };
 		1D318436DD234E3A18F0B09E /* KeychainService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeychainService.swift; sourceTree = "<group>"; };
 		2C6F65504B97658B784D052A /* WebSocketClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WebSocketClient.swift; sourceTree = "<group>"; };
 		31142236A2D6F0C4C637A287 /* Message.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Message.swift; sourceTree = "<group>"; };
@@ -52,6 +54,7 @@
 			isa = PBXGroup;
 			children = (
 				1A2A42EE358FC00A99E7E36F /* ANSIParser.swift */,
+				F1A4B2C3D4E5F6A7B8C9D0F1 /* TerminalState.swift */,
 			);
 			path = Utilities;
 			sourceTree = "<group>";
@@ -211,6 +214,7 @@
 				8539F3B606429189DE4C8791 /* SessionView.swift in Sources */,
 				CCE94392A58EEC5C87C49283 /* SessionsListView.swift in Sources */,
 				9530CF17E97F01BD340F4D00 /* WebSocketClient.swift in Sources */,
+				E1A4B2C3D4E5F6A7B8C9D0E1 /* TerminalState.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

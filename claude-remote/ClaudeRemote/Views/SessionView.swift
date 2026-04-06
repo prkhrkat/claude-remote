@@ -10,8 +10,8 @@ struct SessionView: View {
         VStack(spacing: 0) {
             ScrollViewReader { proxy in
                 ScrollView {
-                    let output = sessionStore.sessionOutputs[sessionId] ?? ""
-                    Text(ANSIParser.parse(output))
+                    let output = sessionStore.sessionOutputs[sessionId] ?? AttributedString()
+                    Text(output)
                         .font(.system(.body, design: .monospaced))
                         .frame(maxWidth: .infinity, alignment: .leading)
                         .padding(.horizontal, 8)
@@ -25,6 +25,30 @@ struct SessionView: View {
                 }
             }
             .background(Color(.systemBackground))
+
+            Divider()
+
+            // Arrow keys + Enter for interactive prompts (selection dialogs, confirmations)
+            HStack(spacing: 0) {
+                Group {
+                    arrowButton(symbol: "arrow.up",   key: [0x1B, 0x5B, 0x41])
+                    arrowButton(symbol: "arrow.down",  key: [0x1B, 0x5B, 0x42])
+                    arrowButton(symbol: "arrow.left",  key: [0x1B, 0x5B, 0x44])
+                    arrowButton(symbol: "arrow.right", key: [0x1B, 0x5B, 0x43])
+                }
+                Spacer()
+                Button(action: { sendRaw([0x0D]) }) {
+                    Label("Enter", systemImage: "return")
+                        .font(.caption)
+                        .padding(.horizontal, 10)
+                        .padding(.vertical, 6)
+                        .background(Color(.tertiarySystemFill))
+                        .clipShape(RoundedRectangle(cornerRadius: 6))
+                }
+            }
+            .padding(.horizontal, 12)
+            .padding(.vertical, 6)
+            .background(Color(.tertiarySystemBackground))
 
             Divider()
 
@@ -43,10 +67,10 @@ struct SessionView: View {
                     .submitLabel(.send)
 
                 Button(action: sendInput) {
-                    Image(systemName: "arrow.up.circle.fill")
+                    Image(systemName: inputText.isEmpty ? "return" : "arrow.up.circle.fill")
                         .font(.title2)
+                        .foregroundColor(inputText.isEmpty ? .secondary : .accentColor)
                 }
-                .disabled(inputText.isEmpty)
             }
             .padding(.horizontal, 12)
             .padding(.vertical, 8)
@@ -69,12 +93,28 @@ struct SessionView: View {
         }
     }
 
+    // MARK: - Helpers
+
     private var currentSession: Session? {
         sessionStore.sessions.first { $0.id == sessionId }
     }
 
+    private func arrowButton(symbol: String, key: [UInt8]) -> some View {
+        Button(action: { sendRaw(key) }) {
+            Image(systemName: symbol)
+                .font(.body)
+                .frame(width: 44, height: 36)
+                .background(Color(.tertiarySystemFill))
+                .clipShape(RoundedRectangle(cornerRadius: 6))
+        }
+        .padding(.trailing, 4)
+    }
+
+    private func sendRaw(_ bytes: [UInt8]) {
+        sessionStore.sendRaw(sessionId: sessionId, data: Data(bytes))
+    }
+
     private func sendInput() {
-        guard !inputText.isEmpty else { return }
         sessionStore.sendInput(sessionId: sessionId, text: inputText)
         inputText = ""
     }

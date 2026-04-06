@@ -64,7 +64,8 @@ public final class PTYSession: @unchecked Sendable {
         var masterFD: Int32 = 0
         var slaveFD: Int32 = 0
 
-        guard openpty(&masterFD, &slaveFD, nil, nil, nil) == 0 else {
+        var initialSize = winsize(ws_row: 24, ws_col: 80, ws_xpixel: 0, ws_ypixel: 0)
+        guard openpty(&masterFD, &slaveFD, nil, nil, &initialSize) == 0 else {
             throw PTYError.openPTYFailed(errno)
         }
         self.masterFD = masterFD
