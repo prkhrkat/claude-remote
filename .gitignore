@@ -1,0 +1,18 @@
+# Swift build artifacts
+.build/
+*.o
+*.d
+
+# Xcode user-specific files
+xcuserdata/
+*.xcuserstate
+*.xcworkspace/xcuserdata/
+
+# macOS
+.DS_Store
+
+# Xcode derived data (if locally present)
+DerivedData/
+
+# Auth token and local config (sensitive)
+.claude-bridge/

@@ -1,0 +1,464 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		143EFBEA1FB24E579DEE01DB /* ConnectionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DD6C57B9AA29540E3D33E388 /* ConnectionView.swift */; };
+		2E1E627D86FC9EDFD7705998 /* ClaudeRemoteApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 875D30F4EA77C24A58D4D666 /* ClaudeRemoteApp.swift */; };
+		4A42E58B92ECEA7799BA2CC5 /* ANSIParserTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07B98D834EAF4BFD6EB3CAD3 /* ANSIParserTests.swift */; };
+		766E6EC58B966173AC0A0209 /* SessionStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = CE355D8E8836B16E8D0978A8 /* SessionStore.swift */; };
+		8539F3B606429189DE4C8791 /* SessionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9F63181A64DCB1BA3C289FCB /* SessionView.swift */; };
+		885F5503AF021AC7DB416EAB /* Session.swift in Sources */ = {isa = PBXBuildFile; fileRef = 15E00DEF99F4FC7BA6CDA56F /* Session.swift */; };
+		9530CF17E97F01BD340F4D00 /* WebSocketClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2C6F65504B97658B784D052A /* WebSocketClient.swift */; };
+		BA1DAAE50DEFD5814957CFC6 /* ANSIParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A2A42EE358FC00A99E7E36F /* ANSIParser.swift */; };
+		C0B19A7203BCFF01CCD59A5A /* Message.swift in Sources */ = {isa = PBXBuildFile; fileRef = 31142236A2D6F0C4C637A287 /* Message.swift */; };
+		CCE94392A58EEC5C87C49283 /* SessionsListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D254B568FABA9807FDC8F9EF /* SessionsListView.swift */; };
+		F5B54118F7DBA2F8CD0A39CF /* KeychainService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1D318436DD234E3A18F0B09E /* KeychainService.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		F2B2F82BE7D12AF57DB75270 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = B37677F843B9E2E61127C71A /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F3929B3B91E1AC5D20ABF740;
+			remoteInfo = ClaudeRemote;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		07B98D834EAF4BFD6EB3CAD3 /* ANSIParserTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ANSIParserTests.swift; sourceTree = "<group>"; };
+		15E00DEF99F4FC7BA6CDA56F /* Session.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Session.swift; sourceTree = "<group>"; };
+		1A2A42EE358FC00A99E7E36F /* ANSIParser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ANSIParser.swift; sourceTree = "<group>"; };
+		1D318436DD234E3A18F0B09E /* KeychainService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeychainService.swift; sourceTree = "<group>"; };
+		2C6F65504B97658B784D052A /* WebSocketClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WebSocketClient.swift; sourceTree = "<group>"; };
+		31142236A2D6F0C4C637A287 /* Message.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Message.swift; sourceTree = "<group>"; };
+		415C3A92863A4D8168E627C8 /* ClaudeRemote.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ClaudeRemote.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		7A86C32322966A1EE3D04B4F /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		875D30F4EA77C24A58D4D666 /* ClaudeRemoteApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClaudeRemoteApp.swift; sourceTree = "<group>"; };
+		9F63181A64DCB1BA3C289FCB /* SessionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionView.swift; sourceTree = "<group>"; };
+		AA945CD7E76D431D720813EA /* ClaudeRemoteTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = ClaudeRemoteTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		CE355D8E8836B16E8D0978A8 /* SessionStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionStore.swift; sourceTree = "<group>"; };
+		D254B568FABA9807FDC8F9EF /* SessionsListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionsListView.swift; sourceTree = "<group>"; };
+		DD6C57B9AA29540E3D33E388 /* ConnectionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConnectionView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		1E62C483F972A314262C91B5 /* Utilities */ = {
+			isa = PBXGroup;
+			children = (
+				1A2A42EE358FC00A99E7E36F /* ANSIParser.swift */,
+			);
+			path = Utilities;
+			sourceTree = "<group>";
+		};
+		3E502825DDE32F557D791520 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				DD6C57B9AA29540E3D33E388 /* ConnectionView.swift */,
+				D254B568FABA9807FDC8F9EF /* SessionsListView.swift */,
+				9F63181A64DCB1BA3C289FCB /* SessionView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		431F5D101EF2C6938C439961 = {
+			isa = PBXGroup;
+			children = (
+				B004280AC8735F0BD7A315F6 /* ClaudeRemote */,
+				D9131378450C4A329376BE46 /* ClaudeRemoteTests */,
+				4CDE0F4356F7FAEE33CFC70B /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		4CDE0F4356F7FAEE33CFC70B /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				415C3A92863A4D8168E627C8 /* ClaudeRemote.app */,
+				AA945CD7E76D431D720813EA /* ClaudeRemoteTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		B004280AC8735F0BD7A315F6 /* ClaudeRemote */ = {
+			isa = PBXGroup;
+			children = (
+				875D30F4EA77C24A58D4D666 /* ClaudeRemoteApp.swift */,
+				7A86C32322966A1EE3D04B4F /* Info.plist */,
+				B08C300BB88A1790D66C6DF1 /* Models */,
+				B506EF13013DF64EA65B73C6 /* Services */,
+				1E62C483F972A314262C91B5 /* Utilities */,
+				3E502825DDE32F557D791520 /* Views */,
+			);
+			path = ClaudeRemote;
+			sourceTree = "<group>";
+		};
+		B08C300BB88A1790D66C6DF1 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				31142236A2D6F0C4C637A287 /* Message.swift */,
+				15E00DEF99F4FC7BA6CDA56F /* Session.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		B506EF13013DF64EA65B73C6 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				1D318436DD234E3A18F0B09E /* KeychainService.swift */,
+				CE355D8E8836B16E8D0978A8 /* SessionStore.swift */,
+				2C6F65504B97658B784D052A /* WebSocketClient.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		D9131378450C4A329376BE46 /* ClaudeRemoteTests */ = {
+			isa = PBXGroup;
+			children = (
+				07B98D834EAF4BFD6EB3CAD3 /* ANSIParserTests.swift */,
+			);
+			path = ClaudeRemoteTests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		8933B7F2FB026069EE08BA5E /* ClaudeRemoteTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3664F3D88973FB6285C40AAD /* Build configuration list for PBXNativeTarget "ClaudeRemoteTests" */;
+			buildPhases = (
+				FD30ADF2C645560C5F6097CC /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				61D4AD109F9761134AA376AD /* PBXTargetDependency */,
+			);
+			name = ClaudeRemoteTests;
+			packageProductDependencies = (
+			);
+			productName = ClaudeRemoteTests;
+			productReference = AA945CD7E76D431D720813EA /* ClaudeRemoteTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		F3929B3B91E1AC5D20ABF740 /* ClaudeRemote */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F7AE8F0989E05A9D9DF5140B /* Build configuration list for PBXNativeTarget "ClaudeRemote" */;
+			buildPhases = (
+				025D250E4697B06E78AA64B9 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ClaudeRemote;
+			packageProductDependencies = (
+			);
+			productName = ClaudeRemote;
+			productReference = 415C3A92863A4D8168E627C8 /* ClaudeRemote.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		B37677F843B9E2E61127C71A /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					F3929B3B91E1AC5D20ABF740 = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 1682F7F6264A22AC6FCDD9BD /* Build configuration list for PBXProject "ClaudeRemote" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 431F5D101EF2C6938C439961;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 4CDE0F4356F7FAEE33CFC70B /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				F3929B3B91E1AC5D20ABF740 /* ClaudeRemote */,
+				8933B7F2FB026069EE08BA5E /* ClaudeRemoteTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		025D250E4697B06E78AA64B9 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BA1DAAE50DEFD5814957CFC6 /* ANSIParser.swift in Sources */,
+				2E1E627D86FC9EDFD7705998 /* ClaudeRemoteApp.swift in Sources */,
+				143EFBEA1FB24E579DEE01DB /* ConnectionView.swift in Sources */,
+				F5B54118F7DBA2F8CD0A39CF /* KeychainService.swift in Sources */,
+				C0B19A7203BCFF01CCD59A5A /* Message.swift in Sources */,
+				885F5503AF021AC7DB416EAB /* Session.swift in Sources */,
+				766E6EC58B966173AC0A0209 /* SessionStore.swift in Sources */,
+				8539F3B606429189DE4C8791 /* SessionView.swift in Sources */,
+				CCE94392A58EEC5C87C49283 /* SessionsListView.swift in Sources */,
+				9530CF17E97F01BD340F4D00 /* WebSocketClient.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FD30ADF2C645560C5F6097CC /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4A42E58B92ECEA7799BA2CC5 /* ANSIParserTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		61D4AD109F9761134AA376AD /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F3929B3B91E1AC5D20ABF740 /* ClaudeRemote */;
+			targetProxy = F2B2F82BE7D12AF57DB75270 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		1750B6EB5158176E38F4EDF9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.prakhar.ClaudeRemoteTests;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/ClaudeRemote.app/ClaudeRemote";
+			};
+			name = Debug;
+		};
+		559A7534B608A762B4F0BC8C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		7778E938B8298DD8865C2604 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = FBDCZ654KJ;
+				INFOPLIST_FILE = ClaudeRemote/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.prakhar.ClaudeRemote;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		80E2CD191D03DFD457A63E57 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = FBDCZ654KJ;
+				INFOPLIST_FILE = ClaudeRemote/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.prakhar.ClaudeRemote;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		C09FCD77D6D05FA0B0E0457D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.prakhar.ClaudeRemoteTests;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/ClaudeRemote.app/ClaudeRemote";
+			};
+			name = Release;
+		};
+		DCF259C48848F2E18129CE18 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		1682F7F6264A22AC6FCDD9BD /* Build configuration list for PBXProject "ClaudeRemote" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DCF259C48848F2E18129CE18 /* Debug */,
+				559A7534B608A762B4F0BC8C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		3664F3D88973FB6285C40AAD /* Build configuration list for PBXNativeTarget "ClaudeRemoteTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1750B6EB5158176E38F4EDF9 /* Debug */,
+				C09FCD77D6D05FA0B0E0457D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		F7AE8F0989E05A9D9DF5140B /* Build configuration list for PBXNativeTarget "ClaudeRemote" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				80E2CD191D03DFD457A63E57 /* Debug */,
+				7778E938B8298DD8865C2604 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = B37677F843B9E2E61127C71A /* Project object */;
+}
